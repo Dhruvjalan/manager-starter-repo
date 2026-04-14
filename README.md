@@ -12,4 +12,12 @@ Practice the professional "Feature Branch" workflow by forking, cloning, and con
 6. **PR**: Push your branch and open a Pull Request.
 
 ### Command History 
-Complete this README.md with the commands you used to complete the tasks above. 
+1.git clone ->To clone the repository from git hub to my pc
+2.git init ->To initaise the git repo.
+3.git commit -m"" -> made a initial commit
+4.git branch <branch_Name> -> to create a new branch by my name
+5.git checkout <branch_Name> -> to switch the branch to this newly created one and start working over it
+6.git add . -> to stagged the changes that I made in index.html
+7.git commit -m"" -> to commit the changes I made with some message.
+8.git push -> to push the changes that we made to our remote repo over the git hub 
+
