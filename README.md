@@ -12,4 +12,19 @@ Practice the professional "Feature Branch" workflow by forking, cloning, and con
 6. **PR**: Push your branch and open a Pull Request.
 
 ### Command History 
-Complete this README.md with the commands you used to complete the tasks above. 
+#After creating fork in github
+git config --global user.name = "Pavithra K"
+git config --global user.email = "pavithrakcdgms2425@gmail.com"
+git clone https://github.com/pavithrakcdgms2425-bot/manager-starter-repo.git
+#inside manager-starter-expo folder
+git init
+git branch pavithra
+git branch 
+git checkout pavithra
+#After changing index.html
+git add index.html
+git commit -m "update my details in index.html"
+#After changing READMe.md
+git add .
+git commit -m "update READMe.md"
+git push --set-upstream origin pavithra
