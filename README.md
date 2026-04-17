@@ -12,4 +12,11 @@ Practice the professional "Feature Branch" workflow by forking, cloning, and con
 6. **PR**: Push your branch and open a Pull Request.
 
 ### Command History 
-Complete this README.md with the commands you used to complete the tasks above. 
+Complete this README.md with the commands you used to complete the tasks above.
+did fork of above one by clicking on fork button in github. 
+git clone  https://github.com/Karthikeya2025/manager-starter-repo.git 
+cd manager-starter-repo
+git checkout -b karthikeya
+git add.
+git commit -m "added my commands"
+git push origin Karthikeya2025
