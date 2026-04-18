@@ -17,4 +17,4 @@ Complete this README.md with the commands you used to complete the tasks above.
 For clone: git clone https://github.com/ch25b027-error/manager-starter-repo.git
 for branch: cd manager-starter-repo,  git branch siva,   git checkout siva(to open it)
 for pushing branch: git push -u origin siva
-for p: 
+for p: git add . , git commit -m "addding",  git push -u origin siva
