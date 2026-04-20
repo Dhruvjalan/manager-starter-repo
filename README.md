@@ -13,3 +13,18 @@ Practice the professional "Feature Branch" workflow by forking, cloning, and con
 
 ### Command History 
 Complete this README.md with the commands you used to complete the tasks above. 
+
+## My Submission
+
+**Name:** Varun Khandelwal
+**GitHub:** https://github.com/varunkhandelwal123
+
+### Commands I used
+
+git clone https://github.com/varunkhandelwal123/manager-starter-repo.git
+cd manager-starter-repo
+git checkout -b varun
+git status
+git add .
+git commit -m "completed README - varun"
+git push origin varun
